@@ -26,7 +26,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract Android project
-        run: unzip -q "jamehnegar11_android_project_test.zip" -d extracted
+        run: unzip -q "jamehnegar11_android_project_final_name.zip" -d extracted
 
       - name: Build APK
         run: gradle assembleDebug
